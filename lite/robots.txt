@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spacecoconutz.github.io/hale-studio/lite/sitemap-index.xml
